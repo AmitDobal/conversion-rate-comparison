@@ -1,0 +1,2 @@
+-- Initial schema setup
+-- This file ensures Flyway can baseline the database
